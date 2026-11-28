@@ -150,6 +150,26 @@
     "category": "Uncategorized"
   },
   {
+    "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8907100#p8907100",
+    "feed_name": "Fidelity",
+    "title": "Re: Fidelity as a one stop shop",
+    "author": "Northern Flicker",
+    "link": "https://www.bogleheads.org/forum/viewtopic.php?p=8907100#p8907100",
+    "content": "<blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div><blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div><br /><br />Last time I looked, VBIL was a little better than MMF. I only keep 1-2 months expenses in MMF. If I get extra cash, it goes into VBIL. I guess it makes me feel a little better. If somehow someone drained my MMF, they wouldn't get the VBIL because it doesn't autoliquidate. I don't see using VBIL in the CMA as a big deal. I agree I could give up a little yield and keep everything in MMF.</div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote>Today<br />VBIL 3.73%<br />SGOV 3.72%<br />FRSXX 3.80%</div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote>A treasury MMF will incorporate rising rates faster. Also, Fidelity could start enforcing the investment limit on FRSXX more robustly at any time.<p>Statistics: Posted by <a href=\"https://www.bogleheads.org/forum/memberlist.php?mode=viewprofile&amp;u=88005\">Northern Flicker</a> \u2014 Sat Nov 28, 2026 12:18 pm</p><hr />",
+    "date": "2026-11-28T18:18:28",
+    "category": "Finance"
+  },
+  {
+    "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8907089#p8907089",
+    "feed_name": "Fidelity",
+    "title": "Re: Fidelity as a one stop shop",
+    "author": "nalor511",
+    "link": "https://www.bogleheads.org/forum/viewtopic.php?p=8907089#p8907089",
+    "content": "<blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div><blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div><br /><br />I guess I am lazy. I would like to initiate a transaction, and if MTL is on, it would pop up and say, would you like to turn off MTL and then turn it back on after this transaction. I would say yes and go about my business.</div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote>1,000,000% this. The MTL implementation is just poor UX. I should not need to go to another page, disable MTL with the risk of forgetting to re-enable it, just to affect a transfer. Prompt me with 2FA / passkey when I try to initiate a transfer from an account that has MTL enabled and *never disable it*. Just allow my one transfer that's been properly authed to go through.</div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote>There's a \"submit feedback\" button in both the app and the website. Or tell reddit.com/r/FidelityInvestments<p>Statistics: Posted by <a href=\"https://www.bogleheads.org/forum/memberlist.php?mode=viewprofile&amp;u=100917\">nalor511</a> \u2014 Sat Nov 28, 2026 11:51 am</p><hr />",
+    "date": "2026-11-28T17:51:37",
+    "category": "Finance"
+  },
+  {
     "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8907085#p8907085",
     "feed_name": "Fidelity",
     "title": "Re: Fidelity as a one stop shop",
@@ -19977,26 +19997,6 @@
     "link": "https://www.nytimes.com/2026/09/19/arts/music/ed-sheeran-macklemore-gaza-tour.html",
     "content": "Ed Sheeran performing in Boston in December. On Saturday, he addressed the Israel-Gaza conflict as he resumed his tour in Philadelphia.",
     "date": "2026-09-20T03:17:53",
-    "category": "NYT"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/09/19/arts/music/duncan-sheik-barely-breathing.html",
-    "feed_name": "NYT (Arts)",
-    "title": "For Duncan Sheik, an Accidental Pop Star, One Hit Was Exactly Enough",
-    "author": "Rob Tannenbaum",
-    "link": "https://www.nytimes.com/2026/09/19/arts/music/duncan-sheik-barely-breathing.html",
-    "content": "Duncan Sheik performing in 1997. One critic at the time praised his \u201csensitive, articulate studies of relationships.\u201d",
-    "date": "2026-09-19T20:10:55",
-    "category": "NYT"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/09/19/arts/colin-jost-pete-davidson-staten-island-ferry.html",
-    "feed_name": "NYT (Arts)",
-    "title": "Pete Davidson and Colin Jost\u2019s Comedy Ferry Has \u2018Hot and Nauseous\u2019 Debut",
-    "author": "Reggie Ugwu",
-    "link": "https://www.nytimes.com/2026/09/19/arts/colin-jost-pete-davidson-staten-island-ferry.html",
-    "content": "The comedians Colin Jost, right, and Pete Davidson were part of a group that bought an old Staten Island Ferry for around $280,000 in 2022.",
-    "date": "2026-09-19T16:32:09",
     "category": "NYT"
   }
 ]
