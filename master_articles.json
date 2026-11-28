@@ -150,6 +150,16 @@
     "category": "Uncategorized"
   },
   {
+    "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8907085#p8907085",
+    "feed_name": "Fidelity",
+    "title": "Re: Fidelity as a one stop shop",
+    "author": "SteveInNJ",
+    "link": "https://www.bogleheads.org/forum/viewtopic.php?p=8907085#p8907085",
+    "content": "<blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div><blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div><br /><br />Two things.<br /><br />I find the Cash Manager Target Minimum Balance function helpful.  It keeps my CMA topped off from my brokerage.  It works with MTL on.<br /><br />I don't really find turning MTL on and off that bad.  I just had to do this yesterday.<br />At the top of the positions page it has a yellow box that MTL is on.  And a link to the security center.<br />Go to the security center under MTL and toggle off<br />Make your transfer and rinse and repeat<br /><br />But yes, it is about 8 extra clicks.<br /><br />And yes, if someone is not holding enough in auto-liquidating money market funds in the brokerage, this would be something that would, have to be done more frequently.</div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote>I guess I am lazy. I would like to initiate a transaction, and if MTL is on, it would pop up and say, would you like to turn off MTL and then turn it back on after this transaction. I would say yes and go about my business.</div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote>1,000,000% this. The MTL implementation is just poor UX. I should not need to go to another page, disable MTL with the risk of forgetting to re-enable it, just to affect a transfer. Prompt me with 2FA / passkey when I try to initiate a transfer from an account that has MTL enabled and *never disable it*. Just allow my one transfer that's been properly authed to go through.<p>Statistics: Posted by <a href=\"https://www.bogleheads.org/forum/memberlist.php?mode=viewprofile&amp;u=142666\">SteveInNJ</a> \u2014 Sat Nov 28, 2026 11:45 am</p><hr />",
+    "date": "2026-11-28T17:45:33",
+    "category": "Finance"
+  },
+  {
     "id": "https://www.nytimes.com/2026/11/22/dining/red-curry-noodles-roasted-sausages-with-chickpeas-and-sheet-pan-pierogies.html",
     "feed_name": "Weeknight Dishes",
     "title": "Red Curry Noodles, Roasted Sausages With Chickpeas and Sheet-Pan Pierogies",
@@ -19988,15 +19998,5 @@
     "content": "The comedians Colin Jost, right, and Pete Davidson were part of a group that bought an old Staten Island Ferry for around $280,000 in 2022.",
     "date": "2026-09-19T16:32:09",
     "category": "NYT"
-  },
-  {
-    "id": "https://www.kmfa.org/pages/22887-austin-classical-guitar-ana-vidoc",
-    "feed_name": "KMFA",
-    "title": "Austin Classical Guitar: Ana Vidoc",
-    "author": "",
-    "link": "https://www.kmfa.org/pages/22887-austin-classical-guitar-ana-vidoc",
-    "content": "AUSTIN CLASSICAL GUITAR PRESENTS:\n\nANA VIDOVIC\n\nSeptember 19 &amp; 20 | Various Times | The Rosette\n\n\n\nIn a season devoted to friendship, we\u2019re inviting back some of our all-time favorite artists and dearest friends.\n\nSuperstar Ana Vidovic will lead the way with one of the greatest pieces ever written: Bach\u2019s monumental Chaconne. For Ana, the Chaconne expresses \u201cthe profound beauty of eternity,\u201d and it is the starting point for a concert full of her fierce technique and eloquent gentleness.\n\nWith works by Schubert, Scarlatti, and Barrios completing the program, we couldn\u2019t ask for a better way to begin the season.\u00a0\u00a0\n\nBUY TICKETS!\n\nEvent Details\nDate: September 19th and 20th\nTime: Varying Showtimes\nVenue: The Rosette\n\nTicket Information\nCost: Varying Prices\nPhone: \n\nPresenter Details: Our mission at ACG is to inspire individuals in the communities we serve through musical experiences of deep personal significance. Community Centered Art-Making is a vibrant expression of this mission. Led by ACG\u2019s Education and Artistic teams with the help of local and international artists and partners, this effort is always about designing opportunities for members of our community to be creative and to express their experience.\n\nEvery project is different, developed over months, sometimes years, of collaboration. This list is a growing library of these projects: what they were inspired by, who they involved and some of the powerful art that was created.",
-    "date": "2026-09-19T16:30:00",
-    "category": "Texas"
   }
 ]
