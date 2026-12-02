@@ -140,6 +140,16 @@
     "category": "Uncategorized"
   },
   {
+    "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8910215#p8910215",
+    "feed_name": "Vanguard",
+    "title": "One-way recurrent transfers only, in but not out",
+    "author": "nisiprius",
+    "link": "https://www.bogleheads.org/forum/viewtopic.php?p=8910215#p8910215",
+    "content": "Vanguard offers automatic recurrent transfers from a bank account <em class=\"text-italics\">into</em> Cash Plus.<br /><br />After searching for it for ten minutes, following some incorrect guidance from a Google AI Summary and Vanguard's own website, it appears that you <strong class=\"text-strong\">cannot</strong> set up recurrent transfers from Cash Plus <em class=\"text-italics\">out</em> to a bank. I wasted a lot of time on this because I just couldn't believe it was true.<br /><br />A Vanguard rep confirmed this and suggested that it is a forthcoming feature.<br /><br />Sigh.<p>Statistics: Posted by <a href=\"https://www.bogleheads.org/forum/memberlist.php?mode=viewprofile&amp;u=2820\">nisiprius</a> \u2014 Wed Dec 02, 2026 10:47 am</p><hr />",
+    "date": "2026-12-02T16:47:47",
+    "category": "Finance"
+  },
+  {
     "id": "https://www.kmfa.org/pages/23582-austin-symphony-orchestra-handel-s-messiah",
     "feed_name": "KMFA",
     "title": "Austin Symphony Orchestra: Handel's Messiah",
@@ -19988,15 +19998,5 @@
     "content": "\u201cYou dream of this as a young director, that opportunity to jump in and make something great kind of on the fly \u2014 on the fly in a large-scale, opera-time frame,\u201d Louisa Proske said.",
     "date": "2026-09-20T09:00:10",
     "category": "NYT"
-  },
-  {
-    "id": "6aa9a6431ceb4c89dfc32b4f",
-    "feed_name": "Wired (Science)",
-    "title": "Tiny Hairs That Help Corals Breathe May Malfunction in Warming Oceans",
-    "author": "Marlowe Starling",
-    "link": "https://www.wired.com/story/tiny-hairs-that-help-corals-breathe-may-malfunction-in-warming-oceans/",
-    "content": "Several new studies have uncovered this long overlooked aspect of coral physiology that could be the key to the animals\u2019 fate in a changing climate.",
-    "date": "2026-09-20T09:00:00",
-    "category": "Magazines"
   }
 ]
