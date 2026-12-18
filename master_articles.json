@@ -80,6 +80,16 @@
     "category": "Texas"
   },
   {
+    "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8921819#p8921819",
+    "feed_name": "Vanguard",
+    "title": "Re: Vanguard Cash Plus Account",
+    "author": "murrays",
+    "link": "https://www.bogleheads.org/forum/viewtopic.php?p=8921819#p8921819",
+    "content": "<blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div><blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div><br />Simple, I'm a decades long, happy Vanguard customer and I'd like an account to hold cash to pay bills that also earns interest.  I'm not interested in having multiple banking and brokerage accounts like my parents did.</div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote>But that's the thing--you can do all brokerage *and banking* at Fidelity, so you don't need to have accounts at multiple institutions. </div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote> <br />That's still N+1<br /><blockquote class=\"uncited\"><div><div class=\"imcger-quote\"><div class=\"imcger-quote-text\"><div>I too was a Vanguard customer for many years, and I still hold Vanguard ETFs.<br /><br />I understand that some folks will keep their accounts at Vanguard, but I certainly don't see any compelling reason to do so.</div><div class=\"imcger-quote-shadow\"></div></div><div class=\"imcger-quote-togglebutton\"></div></div></div></blockquote>The potential for a large amount of capital gains being realized due to some error is reason enough for me.<br /><br />I'm glad it worked out for you, but I'm not about to switch over 7 accounts just for a bit better online bank.<p>Statistics: Posted by <a href=\"https://www.bogleheads.org/forum/memberlist.php?mode=viewprofile&amp;u=199962\">murrays</a> \u2014 Fri Dec 18, 2026 1:07 pm</p><hr />",
+    "date": "2026-12-18T19:07:25",
+    "category": "Finance"
+  },
+  {
     "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8921805#p8921805",
     "feed_name": "Vanguard",
     "title": "Re: Vanguard Cash Plus Account",
@@ -19988,15 +19998,5 @@
     "content": "\u201cI Play Rocky\u201d and \u201cBeing Heumann\u201d were the runners-up for the People\u2019s Choice Award, which can be predictive of best picture at the Oscars.",
     "date": "2026-09-20T17:46:26",
     "category": "NYT"
-  },
-  {
-    "id": "3fa759ed99ab000d7f690530c15c40ef",
-    "feed_name": "The Atlantic",
-    "title": "Trump\u2019s Monumental Obsession",
-    "author": "Tom Nichols",
-    "link": "https://www.theatlantic.com/ideas/2026/09/trumps-arch-arsenal/688723/",
-    "content": "The president fantasizes about a capital city full of memorials\u2014to himself.",
-    "date": "2026-09-20T17:17:14",
-    "category": "Magazines"
   }
 ]
