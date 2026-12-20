@@ -50,6 +50,16 @@
     "category": "Uncategorized"
   },
   {
+    "id": "https://www.nytimes.com/2026/12/20/dining/we-wish-you-a-merry-weeknight-dinner.html",
+    "feed_name": "Weeknight Dishes",
+    "title": "We Wish You a Merry Weeknight Dinner",
+    "author": "Emily Weinstein",
+    "link": "https://www.nytimes.com/2026/12/20/dining/we-wish-you-a-merry-weeknight-dinner.html",
+    "content": "Classic shrimp scampi, sheet-pan roast chicken and salmon with green beans in red pepper sauce are fast and festive.",
+    "date": "2026-12-20T14:00:05",
+    "category": "Uncategorized"
+  },
+  {
     "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8922811#p8922811",
     "feed_name": "Vanguard",
     "title": "Re: Vanguard Cash Plus Account",
@@ -19987,16 +19997,6 @@
     "link": "https://www.nytimes.com/2026/09/21/t-magazine/stephen-antonakos-neon-sculpture-nyc-home.html",
     "content": "In the 1960s, having discovered a deep affection for the material, the artist Stephen Antonakos transformed his SoHo home into a kaleidoscopic fever dream.",
     "date": "2026-09-21T09:01:45",
-    "category": "NYT"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/09/21/arts/dance/dancing-with-shakespeares-lovely-boy.html",
-    "feed_name": "NYT (Arts)",
-    "title": "Dancing With Shakespeare\u2019s \u2018Lovely Boy\u2019",
-    "author": "Brian Seibert",
-    "link": "https://www.nytimes.com/2026/09/21/arts/dance/dancing-with-shakespeares-lovely-boy.html",
-    "content": "The dancer-actor Robert Fairchild is choreographing and directing for the first time with \u201cLord Chamberlain\u2019s Men.\u201d",
-    "date": "2026-09-21T09:01:12",
     "category": "NYT"
   }
 ]
