@@ -50,6 +50,16 @@
     "category": "Uncategorized"
   },
   {
+    "id": "https://www.nytimes.com/2026/12/27/dining/five-weeknight-dinners-for-however-fancy-you-feel.html",
+    "feed_name": "Weeknight Dishes",
+    "title": "Five Weeknight Dinners for However Fancy You Feel",
+    "author": "Emily Weinstein",
+    "link": "https://www.nytimes.com/2026/12/27/dining/five-weeknight-dinners-for-however-fancy-you-feel.html",
+    "content": "Go all out with Andy Baraghani\u2019s (actually simple) steak with green olive salsa verde, or keep things easy-cheesy with Ali Slagle\u2019s white bean tomato bake.",
+    "date": "2026-12-27T14:00:02",
+    "category": "Uncategorized"
+  },
+  {
     "id": "https://www.bogleheads.org/forum/viewtopic.php?p=8925997#p8925997",
     "feed_name": "Vanguard",
     "title": "Re: Vanguard Cash Plus Account",
@@ -19988,15 +19998,5 @@
     "content": "It is, unfortunately, the wrong question.",
     "date": "2026-09-21T10:00:00",
     "category": "Magazines"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/09/21/arts/design/nigeria-art-collector-ceil-pultizer-metropolitan-museum-hollein.html",
-    "feed_name": "NYT (Arts)",
-    "title": "A Collector\u2019s Art, on Loan to the Met, Will Be Owned by Nigeria",
-    "author": "Colin Moynihan",
-    "link": "https://www.nytimes.com/2026/09/21/arts/design/nigeria-art-collector-ceil-pultizer-metropolitan-museum-hollein.html",
-    "content": "Novel collaborations with countries of origin allow objects in private U.S. collections to be repatriated and head for the Met on loan.",
-    "date": "2026-09-21T09:04:17",
-    "category": "NYT"
   }
 ]
